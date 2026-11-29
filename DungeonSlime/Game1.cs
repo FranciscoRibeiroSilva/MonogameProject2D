@@ -6,13 +6,18 @@ namespace DungeonSlime;
 
 public class Game1 : Game
 {
+    //gerenciador de dispositivo grafico
     private GraphicsDeviceManager _graphics;
+    //lote de sprinte que compacta tudo e manda para desenhar
     private SpriteBatch _spriteBatch;
 
     public Game1()
     {
+        //instancia do video
         _graphics = new GraphicsDeviceManager(this);
+        //de onde vem o conteudo
         Content.RootDirectory = "Content";
+        _graphics.IsFullScreen = true;
         IsMouseVisible = true;
     }
 
@@ -42,7 +47,7 @@ public class Game1 : Game
 
     protected override void Draw(GameTime gameTime)
     {
-        GraphicsDevice.Clear(Color.CornflowerBlue);
+        GraphicsDevice.Clear(Color.BlanchedAlmond);
 
         // TODO: Add your drawing code here
 
